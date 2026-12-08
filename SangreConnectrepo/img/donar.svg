@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 150" role="img" aria-label="Bolsa de sangre con un corazón">
-<rect width="640" height="150" rx="20" fill="#fde7ef"/>
-<circle cx="560" cy="30" r="36" fill="#fbd3e0"/>
-<path d="M200 40 q0 -22 20 -22 h60 q20 0 20 22 v58 q0 30 -50 34 q-70 -4 -50 -34z" fill="#ffffff" stroke="#c93a6e" stroke-width="4"/>
-<path d="M250 62 C250 62 232 84 232 96 a18 18 0 0 0 36 0 C268 84 250 62 250 62Z" fill="#c93a6e"/>
-<path d="M250 18 v-10" stroke="#c93a6e" stroke-width="4" stroke-linecap="round"/>
-<path d="M300 100 q60 10 90 -20 q25 -26 60 -10" fill="none" stroke="#e88aab" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 9"/>
-<path d="M480 98 c-22 -16 -26 -34 -12 -40 c8 -3 12 2 12 7 c0 -5 4 -10 12 -7 c14 6 10 24 -12 40z" fill="#c93a6e"/>
-</svg>
