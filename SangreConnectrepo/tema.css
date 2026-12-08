@@ -1,0 +1,204 @@
+/* ===== Tema SangreConnect: rosa + vino + verde azulado profundo + menta + crema ===== */
+:root{
+ --rosa:#c43d70;--rosa2:#a32f5b;--blush:#f9e8ef;--blushline:#efd0d0;
+ --vino:#5d1b34;--teal:#073a3a;--teal2:#0b5252;--menta:#e4f2f0;--mentaline:#bfe0db;
+ --crema:#fdf8f3;--urg:#a8203f;--urg2:#7f1830;
+ --r-s:10px;--r-m:14px;--r-l:18px;--t:.18s ease;
+ --sel:#c43d70;--sel2:#5d1b34;--selsoft:#f9e8ef;--selline:#efd0d0;
+ --bg:#fdf8f3;--ink:#23201f;--mute:#625c5a;--line:#ece3de;
+ --red:#c43d70;--teal2:#5d1b34;--soft:#f9e8ef;--alert:#a8203f;
+ --sh:0 1px 2px rgba(35,32,31,.05);
+}
+body{font-family:Inter,Manrope,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);line-height:1.55;background-color:var(--crema);background-image:radial-gradient(52rem 36rem at -8% -6%,rgba(196,61,112,.11),transparent 62%),radial-gradient(46rem 34rem at 108% 26%,rgba(191,224,219,.6),transparent 62%),radial-gradient(rgba(93,27,52,.07) 1px,transparent 1.3px);background-size:auto,auto,24px 24px;background-attachment:fixed,fixed,scroll}
+h1,h2,b,button{font-family:inherit}
+h1{font-size:1.75rem;font-weight:700;letter-spacing:-.02em;color:var(--vino)}
+h2{font-size:1.15rem;font-weight:700;color:var(--teal)}
+.mute{color:var(--mute)}
+
+/* encabezado y navegación */
+header{background:#fff;border-bottom:1px solid var(--line);backdrop-filter:none}
+header b{color:var(--vino);font-weight:700}
+header span{color:var(--mute);border-left-color:var(--line)}
+header .urg{background:var(--urg);color:#fff;border-radius:99px;font-weight:600;padding:9px 18px}
+header .urg:hover{background:var(--urg2)}
+nav{background:rgba(253,248,243,.85);backdrop-filter:blur(6px)}
+nav button{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:600;color:var(--teal);transition:background var(--t),color var(--t)}
+nav button svg{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+nav button:hover{background:var(--blush);color:var(--vino)}
+nav button.on,nav button.on:hover{background:var(--rosa);color:#fff;box-shadow:none}
+
+/* tarjetas */
+.card{border-radius:var(--r-l);border:1px solid var(--line);box-shadow:var(--sh);padding:20px 22px;transition:border-color var(--t)}
+.card:hover,#v[data-tab=donar] .card:hover,#v[data-tab=pedir] .card:hover{box-shadow:var(--sh);border-color:var(--blushline)}
+.ph{border-radius:var(--r-l);box-shadow:none;border:1px solid var(--line)}
+.st div{border-radius:var(--r-m);box-shadow:none;background:#fff;border:1px solid var(--line);border-top:3px solid var(--rosa);color:var(--mute)}
+.st div:nth-child(2){border-top-color:var(--teal)}
+.st div:nth-child(3){border-top-color:var(--vino)}
+.st b{color:var(--vino);font-weight:700}
+.st div:nth-child(2) b{color:var(--teal)}
+.sos,.ai{background:var(--menta);border:1px solid var(--mentaline);border-left:4px solid var(--teal);border-radius:var(--r-m);color:var(--teal)}
+.ai{border-radius:var(--r-s)}
+.tw{border-radius:var(--r-m);box-shadow:none;border:1px solid var(--line)}
+th{background:var(--menta);color:var(--teal)}
+table{background:#fff}
+
+/* botones */
+button{border-radius:var(--r-m);box-shadow:none!important;background:var(--red);transition:background var(--t),color var(--t),border-color var(--t),transform var(--t)}
+button:hover{background:var(--vino)}
+button:active{transform:scale(.98)}
+button.sec{background:#fff;border:1.5px solid var(--rosa);color:var(--vino)}
+button.sec:hover{background:var(--blush);color:var(--vino)}
+.fab{background:var(--teal);color:#fff;box-shadow:0 6px 18px rgba(7,58,58,.28)!important}
+.fab:hover{background:var(--teal2)}
+.pn{border-radius:var(--r-l);box-shadow:0 12px 36px rgba(35,32,31,.18);border-color:var(--line)}
+.m.ia{background:var(--menta);color:var(--teal)}
+.m.yo{background:var(--rosa)}
+.chips button{background:#fff;color:var(--vino);border:1.5px solid var(--blushline)}
+.chips button:hover{background:var(--blush);color:var(--vino)}
+footer button.lk{background:none;color:var(--mute)}
+footer button.lk:hover{background:none;color:var(--vino)}
+.x{background:none}.x:hover{background:var(--blush)}
+
+/* campos */
+input,select{background:#fff;border:1.5px solid #ddd3cd;border-radius:var(--r-s);min-height:48px;transition:border-color var(--t),box-shadow var(--t)}
+input:hover,select:hover{border-color:#c9bdb6}
+input:focus,select:focus{border-color:var(--rosa);box-shadow:0 0 0 3px rgba(196,61,112,.18)}
+.d span{background:#fff;border:1.5px solid #ddd3cd;transition:background var(--t),color var(--t),border-color var(--t)}
+.d span:hover{border-color:var(--rosa)}
+.d input:checked+span{background:var(--rosa);border-color:var(--rosa);color:#fff}
+.bad{border-color:var(--urg)!important;background:#fdeef1!important}
+.err{color:var(--urg)}
+.bn{background:var(--blush);color:var(--vino)}
+
+/* pasos y selector */
+.seg{background:var(--blush);border-radius:var(--r-m)}
+.seg button{color:var(--vino);border-radius:var(--r-s);background:none}
+.seg button:hover{background:rgba(196,61,112,.1);color:var(--vino)}
+.seg button.on,.seg button.on:hover{background:var(--rosa);color:#fff}
+.stp{border-radius:var(--r-m);background:#fff;color:var(--ink)}
+.stp:hover{background:var(--crema);color:var(--ink)}
+.stp span{background:var(--blush);color:var(--vino)}
+.stp.on{border-color:var(--rosa)}
+.stp.on span,.stp.done span{background:var(--rosa);color:#fff}
+.prog{height:6px;background:var(--blush)}
+.prog i{background:var(--rosa)}
+.tag{background:var(--blush);color:var(--vino)}
+.tag.ok{background:var(--oksoft);color:var(--ok)}
+.tag.ur{background:var(--urg);color:#fff}
+
+/* urgencia */
+.urgcard{background:var(--urg);background-image:none;border-radius:var(--r-l);box-shadow:none;padding:26px 24px;animation:none}
+.urgcard::after{opacity:.12}
+.urgcard h1{color:#fff;font-weight:700}
+.urgcard button{background:#fff;color:var(--urg);font-weight:700;animation:none}
+.urgcard button:hover{background:var(--blush);color:var(--urg2)}
+
+/* tarjeta rosa de donar */
+button.rolecard{background:var(--blush);border:1px solid var(--blushline);color:var(--vino)}
+button.rolecard:hover{background:#f5d9e5;color:var(--vino)}
+.rolecard .ic{background:#f3c2d5}
+.rolecard small{color:#8f5068}
+
+/* por sección */
+#v[data-tab=donar]{--red:#c43d70;--teal2:#5d1b34;--soft:#f9e8ef;--line:#efdfe4}
+#v[data-tab=pedir]{--red:#a8203f;--teal2:#7f1830;--soft:#fbeaee;--line:#f0dde1}
+#v[data-tab=pedir] h1{color:var(--urg2)}
+#v[data-tab=pedir] button:hover{background:var(--urg2)}
+#v[data-tab=pedir] button.sec{border-color:var(--urg);color:var(--urg2);background:#fff}
+#v[data-tab=pedir] button.sec:hover{background:#fbeaee}
+#v[data-tab=pedir] input:focus,#v[data-tab=pedir] select:focus{border-color:var(--urg);box-shadow:0 0 0 3px rgba(168,32,63,.16)}
+#v[data-tab=pedir] .d input:checked+span{background:var(--urg);border-color:var(--urg)}
+#v[data-tab=pedir] .d span:hover{border-color:var(--urg)}
+#v[data-tab=hosp],#v[data-tab=admin]{--red:#073a3a;--teal2:#0b5252;--soft:#e4f2f0;--line:#d6e6e3;--sel:#073a3a;--selsoft:#e4f2f0}
+#v[data-tab=hosp] h1,#v[data-tab=admin] h1{color:var(--teal)}
+#v[data-tab=hosp] button:hover,#v[data-tab=admin] button:hover{background:var(--teal2)}
+#v[data-tab=hosp] button.sec,#v[data-tab=admin] button.sec{border-color:var(--teal);color:var(--teal);background:#fff}
+#v[data-tab=hosp] button.sec:hover,#v[data-tab=admin] button.sec:hover{background:var(--menta)}
+#v[data-tab=hosp] input:focus,#v[data-tab=admin] input:focus,#v[data-tab=hosp] select:focus,#v[data-tab=admin] select:focus{border-color:var(--teal);box-shadow:0 0 0 3px rgba(7,58,58,.15)}
+#v[data-tab=hosp] .tag,#v[data-tab=admin] .tag{background:var(--menta);color:var(--teal)}
+.bar i{background:var(--teal)}
+
+/* animaciones cortas */
+#v.in>*,.sw{animation:rise .2s ease backwards}
+#v.in>*:nth-child(n){animation-delay:0s}
+.prog i{transition:width .2s}
+.stp span,.stp p{transition-duration:.18s}
+.tick{animation-duration:.2s}
+
+/* móvil */
+@media(max-width:600px){
+ nav button{padding:9px 12px;font-size:.85rem}
+ nav button svg{width:16px;height:16px}
+ h1{font-size:1.5rem}
+ .card{padding:16px}
+}
+
+/* ===== Portada, bloques nuevos y selector de gotas ===== */
+#v[data-tab=inicio]{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;align-items:start;grid-template-rows:none}
+#v[data-tab=inicio]>*{grid-row:auto!important;grid-column:1/-1!important;margin:0!important}
+#v[data-tab=inicio]>.sos{margin:0!important}
+.banner{display:grid;grid-template-columns:1.05fr .95fr;gap:28px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:24px;padding:38px;position:relative;overflow:hidden}
+.banner::before{content:"";position:absolute;right:-70px;bottom:-90px;width:300px;height:300px;border-radius:50%;background:var(--menta);opacity:.75}
+.banner::after{content:"";position:absolute;left:-50px;top:-60px;width:180px;height:180px;border-radius:50%;background:var(--blush);opacity:.9}
+.banner>*{position:relative;z-index:1}
+.eyebrow{display:inline-flex;align-items:center;gap:6px;background:var(--blush);color:var(--vino);font-size:.8rem;font-weight:600;padding:5px 12px 5px 9px;border-radius:99px;margin-bottom:16px}
+.eyebrow svg{width:15px;height:15px;fill:none;stroke:var(--rosa);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.banner h1{font-size:2.6rem;line-height:1.08;margin:0 0 14px;letter-spacing:-.025em}
+.banner h1 em{font-style:normal;color:var(--rosa)}
+.banner p{color:var(--mute);font-size:1.05rem;margin:0}
+.banner .ph{margin:0!important;border:0;border-radius:var(--r-l);align-self:center}
+.acciones{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.acciones>*{margin:0!important}
+.acciones .urgcard{display:flex;flex-direction:column;justify-content:center}
+.acciones button.rolecard{padding:22px;gap:16px;height:100%}
+.acciones .rolecard .ic{width:56px;height:56px}
+.acciones .rolecard .ic svg{width:28px;height:28px}
+.acciones .rolecard .tx{font-size:1.2rem}
+.acciones .rolecard small{font-size:.92rem}
+.disp,.tr{background:#fff;border:1px solid var(--line);border-radius:var(--r-l)}
+.disp{padding:24px}
+.disp h2{margin:0 0 2px}
+.disp h3{font-size:.95rem;margin:20px 0 10px;color:var(--vino)}
+.disp .mute{margin:0}
+.gotas{display:grid;grid-template-columns:repeat(4,1fr);gap:14px 10px;margin-top:18px}
+.gota{display:flex;flex-direction:column;align-items:center;gap:4px}
+.gd{position:relative;width:52px;height:60px}
+.gd svg{width:100%;height:100%;fill:var(--blush);stroke:var(--blushline);stroke-width:1}
+.gd b{position:absolute;left:0;right:0;top:27px;text-align:center;font-size:.85rem;color:var(--vino)}
+.gota.hay .gd svg{fill:var(--rosa);stroke:var(--rosa)}
+.gota.hay .gd b{color:#fff}
+.gota small{font-size:.75rem;color:var(--mute)}
+.zs{display:flex;flex-wrap:wrap;gap:8px}
+.z{background:#f3f3f1;color:var(--mute);border-radius:99px;padding:6px 13px;font-size:.85rem}
+.z.hay{background:var(--menta);color:var(--teal)}
+.z b{margin-left:4px}
+.trust{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.tr{padding:22px}
+.tr b{display:block;color:var(--vino);margin:12px 0 4px;font-size:1.02rem}
+.tr p{margin:0;color:var(--mute);font-size:.92rem}
+.tic{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:var(--menta)}
+.tic svg{width:24px;height:24px;fill:none;stroke:var(--teal);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.quien h2,#v[data-tab=inicio]>#how h2{margin-top:0}
+.quien .card{margin-bottom:0}
+@media(min-width:860px){
+ #v[data-tab=inicio]{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 24px}
+ #v[data-tab=inicio]>.quien{grid-column:1!important}
+ #v[data-tab=inicio]>#how{grid-column:2!important}
+ .gotas{grid-template-columns:repeat(8,1fr)}
+}
+@media(max-width:760px){
+ .banner{grid-template-columns:1fr;padding:24px 20px;gap:18px}
+ .banner h1{font-size:2rem}
+ .acciones,.trust{grid-template-columns:1fr}
+}
+
+/* tipo de sangre en gotas */
+.vh{position:absolute!important;width:1px!important;height:1px!important;min-height:0!important;padding:0!important;border:0!important;opacity:0;overflow:hidden;pointer-events:none}
+.tipos{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:4px}
+button.tipo{margin:0;height:54px;padding:0;display:flex;align-items:center;justify-content:center;gap:6px;background:var(--soft);color:var(--teal2);border:1.5px solid transparent;font-weight:700;font-size:1rem}
+button.tipo svg{width:16px;height:18px;fill:var(--red);flex:none}
+button.tipo:hover{background:#fff;border-color:var(--red);color:var(--teal2)}
+button.tipo.on,button.tipo.on:hover{background:var(--red);color:#fff;border-color:var(--red)}
+button.tipo.on svg{fill:#fff}
+button.tipo.nose{grid-column:1/-1;height:44px;font-weight:600;font-size:.92rem}
+select.bad+.tipos{outline:2px solid var(--urg);outline-offset:4px;border-radius:12px}
